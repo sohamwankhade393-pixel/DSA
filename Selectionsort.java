@@ -31,3 +31,5 @@ public class Selectionsort {
         
     }
 }
+
+//output 3 3 3 5 5
