@@ -27,4 +27,4 @@ public class Bubblesort{
     }
 }
 
-//output 
+//output 1 2 3 4 5
